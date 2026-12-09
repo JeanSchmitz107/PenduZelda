@@ -149,8 +149,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f8314e937b2685b479f41f0a750eb079, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  TextNbrTentatives: {fileID: 197971751}
+  textNbrTentatives: {fileID: 0}
   tentatives: 0
+  textLettersFalse: {fileID: 909979145}
+  imagePendu: {fileID: 0}
 --- !u!212 &85939091
 SpriteRenderer:
   serializedVersion: 2
@@ -2036,7 +2038,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 33f0d6b3b2ddad74da9fab623294b6a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SubmitButton
-  LetterSubmit: {fileID: 1485713752}
+  letterSubmit: {fileID: 1485713752}
 --- !u!1 &2080000323
 GameObject:
   m_ObjectHideFlags: 0
