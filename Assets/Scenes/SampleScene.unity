@@ -1254,13 +1254,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f8314e937b2685b479f41f0a750eb079, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  textHiddenWord: {fileID: 1478225330}
   textNbrTentatives: {fileID: 197971751}
   tentatives: 0
   textLettersFalse: {fileID: 909979145}
   imagePendu: {fileID: 715210248}
-  imageInitialPendu: {fileID: -968433176464031124, guid: f3c3893b31c98421caa67da7c124db53, type: 3}
-  hiddenWord: Word
-  lettresUsed: wod
+  imageInTimePendu:
+  - {fileID: 5709773596692785951, guid: 419efb7be90864210a4056bcf37afe6b, type: 3}
+  - {fileID: 5705202679651737339, guid: 0a98341b1c4b34c79ac3655651a4d406, type: 3}
+  - {fileID: 115691272220259572, guid: 911601aa245844afe864576055e185f2, type: 3}
+  - {fileID: -3097671033901601695, guid: ecab2f3d3bcfc4a8ea0112d6b67f7cff, type: 3}
+  - {fileID: -2133824364045219908, guid: 5959c934bb2b44eca8c0d98c20855531, type: 3}
+  - {fileID: 2964051208838896795, guid: 87997b4c6203d489bb90b93689ab99dc, type: 3}
+  - {fileID: -968433176464031124, guid: f3c3893b31c98421caa67da7c124db53, type: 3}
+  hiddenWord: pizza
+  lettresUsed: 
+  lettresFalse: 
 --- !u!1 &1374156269
 GameObject:
   m_ObjectHideFlags: 0
@@ -1951,6 +1960,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SubmitButton
   letterSubmit: {fileID: 1485713752}
+  gameManager: {fileID: 1136953035}
 --- !u!1 &2080000323
 GameObject:
   m_ObjectHideFlags: 0
